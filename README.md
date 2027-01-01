@@ -8,4 +8,4 @@ Open `index.html` in a browser. The application is self-contained, with embedded
 
 GitHub Pages can serve `main` from the repository root. Review permissions and project imagery before enabling any public deployment. The current build includes real D’Mode project imagery and context.
 
-This repository preserves the source prototype; client-facing and mobile-first editions can be developed separately.
+This repository preserves the source prototype; client-facing and mobile-first editions can be developed separately. 
